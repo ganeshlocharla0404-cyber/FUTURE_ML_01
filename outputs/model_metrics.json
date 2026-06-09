@@ -1,0 +1,15 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "mae": 119.36550111877335,
+    "rmse": 156.52151166925864,
+    "mape": 7.776135787661145,
+    "r2": 0.8916708412872875
+  },
+  "last_30_days_sales": 455800.23,
+  "forecast_next_30_days_sales": 396254.44,
+  "forecast_change_pct": -13.06,
+  "top_forecast_category": "Grocery",
+  "top_forecast_store": "Metro Central",
+  "business_recommendation": "Plan inventory for a -13.1% sales change over the next 30 days. Prioritize stock availability for Grocery and staffing around Metro Central."
+}
